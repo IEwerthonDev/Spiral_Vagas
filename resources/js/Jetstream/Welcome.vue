@@ -23,7 +23,7 @@
         <div class="bg-gray-600 grid grid-cols-1 md:grid-cols-2">
             <div class="p-6">
                 <div class="flex items-center">
-                    <img class="block h-9 w-auto" height="100px" width="100px" src="https://www.flaticon.com/svg/static/icons/svg/137/137099.svg"></img>
+                    <img class="block h-9 w-auto" height="100px" width="100px" src="/img/spiral.svg" alt="Spiral"></img>
                     <div class="ml-4 text-lg text-gray-100 leading-7 font-semibold"><a href="/vagas">Vá para a plataforma!</a></div>
                 </div>
 

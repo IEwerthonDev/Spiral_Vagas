@@ -22,7 +22,8 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 Route::group(['middleware' => ['auth:sanctum', 'verified']], function(){
     Route::get('/usuario', [UsuarioController::class, 'index']);
     Route::post('/vagas/store', [VagaController::class, 'store']);
-    Route::post('/vagas/update/{vagaId}', [VagaController::class, 'update']);
+    Route::post('/vagas/update/{vaga}', [VagaController::class, 'update']);
+    Route::delete('/vagas/{vaga}', [VagaController::class, 'destroy']);
     Route::get('/vagas/resgatarVagas', [VagaController::class, 'resgatarVagas']);
     Route::get('/vagas/resgatarVaga', [VagaController::class, 'resgatarVaga']);
 });
